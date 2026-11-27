@@ -1,0 +1,38 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build plagiarism detector",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-Wall",
+                "-Wextra",
+                "-std=c99",
+                "${workspaceFolder}/plagiarism_detector.c",
+                "-o",
+                "${workspaceFolder}/plagiarism_detector.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$gcc"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "Run plagiarism detector",
+            "type": "shell",
+            "command": "${workspaceFolder}/plagiarism_detector.exe",
+            "args": ["source1.c", "source2.c"],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "dependsOn": "Build plagiarism detector",
+            "dependsOrder": "sequence",
+            "problemMatcher": []
+        }
+    ]
+}
