@@ -2,7 +2,7 @@
 
 A minimal C99 command-line tool that compares two C source files for structural and token-level similarity using lexical analysis, Longest Common Subsequence (LCS) matching, and a compact AST comparison.
 
-## Project Structure
+## Project Structur
 
 - `plagiarism_detector.c` — Complete implementation (lexer, LCS matcher, compact AST builder, and report generator).
 - `source1.c` — Sample C file (default File 1 when no CLI arguments are provided).
